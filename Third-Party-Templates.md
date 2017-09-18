@@ -1,0 +1,1 @@
+* [Inferno](https://github.com/callodacity/electron-forge-template-inferno)
